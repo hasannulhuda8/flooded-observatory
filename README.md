@@ -25,4 +25,8 @@ Open `game/index.html` in desktop Chrome (static files, no network).
 Moon Minnow (8) · Cyan Jelly (37) · Glass Ray (120) · Magenta Eel (85) ·
 Velvet Squid (70) · Crown Jelly (180) · Gold Koi (45) · PRISM MANTA (650).
 
+Scene plates in `game/art/` are generated illustration assets integrated as
+local offline files; UI, line/hook evidence, tension and effects are drawn
+in canvas over them.
+
 MIT licensed. Built for the make.fun best-fishing-game bounty.
